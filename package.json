@@ -5,7 +5,8 @@
   "type": "module",
   "description": "蓝白学术风 PPT 技能包（DUT Version），打包为 DeepSeek Harness 插件。",
   "exports": {
-    ".": "./index.js"
+    ".": "./index.js",
+    "./package.json": "./package.json"
   },
   "dsh": {
     "bundle": {
