@@ -1,0 +1,1388 @@
+{
+ "theme": "party-red",
+ "fonts": {
+  "display": "TencentSans W7",
+  "body": "Source Han Serif CN Heavy"
+ },
+ "layout_profile": "dense",
+ "title": "从零到闪耀｜优秀团员答辩（全量图片版）",
+ "meta": {
+  "institution": "大连理工大学",
+  "footer_org": "大连理工大学 · 数理基础科学 2503 · 优秀团员答辩",
+  "nav": [
+   "01 思想建设",
+   "02 志愿服务",
+   "03 组织活动",
+   "04 扎根突围"
+  ],
+  "nav_style": "none",
+  "footer_section": false,
+  "image_fit": "smart",
+  "source_manifest": "layout_manifest.json",
+  "source_images": [
+   "figs_all/p01_x0006.jpg",
+   "figs_all/p01_x0009.jpg",
+   "figs_all/p01_x0011.jpg",
+   "figs_all/p01_x0013.jpg",
+   "figs_all/p01_x0105.jpg",
+   "figs_all/p02_x0111.jpg",
+   "figs_all/p02_x0113.jpg",
+   "figs_all/p03_x0250.jpg",
+   "figs_all/p04_x1303.jpg",
+   "figs_all/p04_x1304.jpg",
+   "figs_all/p04_x1306.jpg",
+   "figs_all/p04_x1402.jpg",
+   "figs_all/p04_x1405.jpg",
+   "figs_all/p04_x1406.jpg",
+   "figs_all/p04_x1407.jpg",
+   "figs_all/p04_x1408.jpg",
+   "figs_all/p04_x1410.jpg",
+   "figs_all/p04_x1411.jpg",
+   "figs_all/p04_x1412.jpg",
+   "figs_all/p04_x1413.jpg",
+   "figs_all/p04_x1414.png",
+   "figs_all/p06_x1614.jpg",
+   "figs_all/p06_x1658.jpg",
+   "figs_all/p06_x1660.jpg",
+   "figs_all/p07_x3224.jpg",
+   "figs_all/p07_x3225.jpg",
+   "figs_all/p07_x3234.jpg",
+   "figs_all/p08_x3340.jpg",
+   "figs_all/p08_x3341.jpg",
+   "figs_all/p08_x3342.jpg",
+   "figs_all/p08_x3343.jpg",
+   "figs_all/p08_x3346.png",
+   "figs_all/p09_x3509.jpg",
+   "figs_all/p09_x3522.jpg",
+   "figs_all/p09_x3523.jpg",
+   "figs_all/p09_x3524.png",
+   "figs_all/p11_x3959.jpg",
+   "figs_all/p11_x4016.jpg",
+   "figs_all/p11_x4073.jpg",
+   "figs_all/p11_x4130.jpg",
+   "figs_all/p11_x4187.jpg",
+   "figs_all/p11_x4244.jpg",
+   "figs_all/p11_x4301.jpg",
+   "figs_all/p12_x4456.jpg",
+   "figs_all/p12_x4457.jpg",
+   "figs_all/p12_x4458.jpg",
+   "figs_all/p12_x4460.jpg",
+   "figs_all/p12_x4462.jpg",
+   "figs_all/p12_x4463.jpg",
+   "figs_all/p12_x4464.jpg",
+   "figs_all/p12_x4465.jpg",
+   "figs_all/p13_x4470.jpg",
+   "figs_all/p13_x4477.png"
+  ],
+  "declared_assets": [
+   "@/dut/dut-emblem-vector.png",
+   "@/dut/dut-emblem-vector-white.png",
+   "@/dut/dut-lockup-blue.png"
+  ],
+  "no_generated_images": true,
+  "logo": "@/dut/dut-emblem-vector.png",
+  "logo_white": "@/dut/dut-emblem-vector-white.png",
+  "lockup": "@/dut/dut-lockup-blue.png"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "variant": "photo_backdrop",
+   "image": "figs_all/p01_x0105.jpg",
+   "src_id": "p01_x0105",
+   "source_page": 1,
+   "caption": "原稿第 01 页封面人物图（原文件原始字节）",
+   "image_caption": "原稿封面配图 · 陈杭喆",
+   "kicker": "优秀团员答辩",
+   "title": "从零到闪耀\n把普通日子练成突围底气",
+   "subtitle": "思想引领 · 志愿服务 · 组织活动 · 学业科创",
+   "en": "FROM ZERO TO HERO  ·  Outstanding League Member Review",
+   "info": [
+    "汇报人：陈杭喆",
+    "数理基础科学 2503",
+    "大连理工大学莱斯特国际学院",
+    "2026 年 11 月"
+   ],
+   "strap": "原稿 53 张配图全部落位 · 新增奖项 2 项已预留空位"
+  },
+  {
+   "type": "toc",
+   "word": "汇报提纲",
+   "word_en": "CONTENTS",
+   "desc": "把思想建设、志愿服务与组织活动放在最前，用行动回答团员的责任。",
+   "items": [
+    {
+     "n": "01",
+     "title": "思想建设 · 筑牢信仰根基",
+     "desc": "红色实践、团支部推优与宣传阵地"
+    },
+    {
+     "n": "02",
+     "title": "志愿服务 · 在需要的地方",
+     "desc": "累计 25 场，从身边小事到活动现场"
+    },
+    {
+     "n": "03",
+     "title": "组织活动 · 从幕后到一线",
+     "desc": "十余项活动保障、推文编辑与影像记录"
+    },
+    {
+     "n": "04",
+     "title": "扎根突围 · 学业与赛场",
+     "desc": "绩点课程、竞赛科创与国际交流"
+    }
+   ],
+   "conclusion": "从“我能做什么”到“我们能成什么”"
+  },
+  {
+   "type": "chapter",
+   "n": "01",
+   "kicker": "CHAPTER",
+   "title": "思想建设 · 筑牢信仰根基",
+   "desc": "从红色研学到团支部推优，把信仰落在一次次具体的行动里。",
+   "points": [
+    "赴西炮台遗迹探寻红色印记（2025/11）",
+    "赴营口探寻红色印记（2026/5）",
+    "2025-2026 学年团支部推优",
+    "负责编辑推文，守住宣传阵地"
+   ],
+   "section": "思想建设"
+  },
+  {
+   "type": "content",
+   "no": "01",
+   "title": "把红色印记，走成日常里的行动",
+   "sub": "2025/11 西炮台 · 2026/5 营口 · 推优与推文编辑",
+   "judgement": {
+    "text": "把每一次完成，都当作下一次进步的起点",
+    "highlights": [
+     "每一次完成"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 2.35,
+     "label": "原稿配图 · 个人信息 / 学习场景 / 精神标语",
+     "caption_h": 0.22,
+     "spare_label": "全部保留",
+     "spare_note": "原稿同页文字：p01 从零到闪耀｜国家奖学金答辩 ｜ 专业班级 ｜ 数理基础科学 2503 陈杭喆 / p03 个人信息 ｜ 学工经历 学院多媒体工作部干事 校心协网宣干事 01 02 ｜ 政治面貌 共青团员 / p13 从零到闪耀，",
+     "note": "原稿第 01、03、13 页配图共 4 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      1,
+      3,
+      13
+     ],
+     "items": [
+      {
+       "file": "figs_all/p01_x0006.jpg",
+       "src_id": "p01_x0006",
+       "source_page": 1,
+       "caption": "p01·1"
+      },
+      {
+       "file": "figs_all/p01_x0013.jpg",
+       "src_id": "p01_x0013",
+       "source_page": 1,
+       "caption": "p01·2"
+      },
+      {
+       "file": "figs_all/p03_x0250.jpg",
+       "src_id": "p03_x0250",
+       "source_page": 3,
+       "caption": "p03·3"
+      },
+      {
+       "file": "figs_all/p13_x4470.jpg",
+       "src_id": "p13_x4470",
+       "source_page": 13,
+       "caption": "p13·4"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "2",
+       "unit": "次",
+       "label": "红色研学实践",
+       "note": "原稿：西炮台、营口两次实践"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "团支部推优",
+       "note": "原稿：2025-2026 学年推优"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "寒假实践先进个人",
+       "note": "原稿校级表彰"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "从记录到行动 · 四条线索",
+     "items": [
+      {
+       "text": "在实地走访中理解历史与责任"
+      },
+      {
+       "text": "在组织生活中校准方向"
+      },
+      {
+       "text": "用推文记录集体活动与典型"
+      },
+      {
+       "text": "把每一次完成当作下一次起点"
+      }
+     ]
+    }
+   ],
+   "conclusion": "把信仰落到具体的事上，才看得见成长的痕迹",
+   "conclusion_label": "思想引领",
+   "conclusion_tone": "red",
+   "nav": 0
+  },
+  {
+   "type": "chapter",
+   "n": "02",
+   "kicker": "CHAPTER",
+   "title": "志愿服务 · 在需要的地方",
+   "desc": "累计志愿服务 25 场，从打扫教学楼、迎新服务，到赛事裁判与朋辈辅导。",
+   "points": [
+    "累计志愿服务 25 场",
+    "打扫教学楼、迎新服务",
+    "赛事裁判、朋辈辅导",
+    "2026/8 访问莱斯特大学并担任摄影组长"
+   ],
+   "section": "志愿服务"
+  },
+  {
+   "type": "content",
+   "no": "02",
+   "title": "25 场服务，把“我能做什么”做成行动",
+   "sub": "原稿第 12 页 8 张服务现场配图，全部保留",
+   "judgement": {
+    "text": "服务不是履历的一行，是我愿意站在需要发生的地方",
+    "highlights": [
+     "愿意站在需要发生的地方"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 3.55,
+     "label": "原稿第 12 页 · 志愿服务现场（8 张全量落位）",
+     "caption_h": 0.22,
+     "spare_label": "一张未删",
+     "spare_note": "原稿同页文字：p12 服务周期 75h + ｜ 服务不是履历的一行， 而是我愿意站在需要发生的地方 ｜ 从“我能做什么”到“我们能成什么”",
+     "note": "原稿第 12 页配图共 8 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      12
+     ],
+     "items": [
+      {
+       "file": "figs_all/p12_x4456.jpg",
+       "src_id": "p12_x4456",
+       "source_page": 12,
+       "caption": "p12·1"
+      },
+      {
+       "file": "figs_all/p12_x4457.jpg",
+       "src_id": "p12_x4457",
+       "source_page": 12,
+       "caption": "p12·2"
+      },
+      {
+       "file": "figs_all/p12_x4458.jpg",
+       "src_id": "p12_x4458",
+       "source_page": 12,
+       "caption": "p12·3"
+      },
+      {
+       "file": "figs_all/p12_x4460.jpg",
+       "src_id": "p12_x4460",
+       "source_page": 12,
+       "caption": "p12·4"
+      },
+      {
+       "file": "figs_all/p12_x4462.jpg",
+       "src_id": "p12_x4462",
+       "source_page": 12,
+       "caption": "p12·5"
+      },
+      {
+       "file": "figs_all/p12_x4463.jpg",
+       "src_id": "p12_x4463",
+       "source_page": 12,
+       "caption": "p12·6"
+      },
+      {
+       "file": "figs_all/p12_x4464.jpg",
+       "src_id": "p12_x4464",
+       "source_page": 12,
+       "caption": "p12·7"
+      },
+      {
+       "file": "figs_all/p12_x4465.jpg",
+       "src_id": "p12_x4465",
+       "source_page": 12,
+       "caption": "p12·8"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "25",
+       "unit": "场",
+       "label": "累计志愿服务",
+       "note": "原稿：累计 25 场"
+      },
+      {
+       "value": "75",
+       "unit": "h+",
+       "label": "服务周期",
+       "note": "原稿：服务周期 75h+"
+      },
+      {
+       "value": "48",
+       "unit": "份",
+       "label": "英语经验笔记",
+       "note": "原稿：笔记 48 份"
+      }
+     ]
+    }
+   ],
+   "conclusion": "累计 25 场服务，从身边小事到国际交流现场",
+   "conclusion_label": "服务成效",
+   "conclusion_tone": "red",
+   "nav": 1
+  },
+  {
+   "type": "content",
+   "no": "03",
+   "title": "从个体丰盈，走向集体共振",
+   "sub": "原稿第 11 页活动合影 4 张 · 服务场景与朋辈互助",
+   "judgement": {
+    "text": "从“我能做什么”到“我们能成什么”，靠一次次同行",
+    "highlights": [
+     "我们能成什么"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 2.35,
+     "label": "原稿第 11 页 · 集体活动与服务合影",
+     "caption_h": 0.22,
+     "spare_label": "4 张",
+     "spare_note": "原稿同页文字：p11 从个体丰盈 ｜ 加入多媒体工作部 寒假社会实践 莱大夏令营 ｜ • 2025/9 • 学年共服务运动会，莱院晚会， 毕业典礼等大小十余项活动拍摄",
+     "note": "原稿第 11 页配图共 4 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      11
+     ],
+     "items": [
+      {
+       "file": "figs_all/p11_x3959.jpg",
+       "src_id": "p11_x3959",
+       "source_page": 11,
+       "caption": "p11·1"
+      },
+      {
+       "file": "figs_all/p11_x4187.jpg",
+       "src_id": "p11_x4187",
+       "source_page": 11,
+       "caption": "p11·2"
+      },
+      {
+       "file": "figs_all/p11_x4244.jpg",
+       "src_id": "p11_x4244",
+       "source_page": 11,
+       "caption": "p11·3"
+      },
+      {
+       "file": "figs_all/p11_x4301.jpg",
+       "src_id": "p11_x4301",
+       "source_page": 11,
+       "caption": "p11·4"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "4",
+       "unit": "类",
+       "label": "服务场景",
+       "note": "清扫 / 迎新 / 裁判 / 朋辈"
+      },
+      {
+       "value": "10+",
+       "unit": "项",
+       "label": "学年服务活动",
+       "note": "原稿：大小十余项活动"
+      },
+      {
+       "value": "1",
+       "unit": "次",
+       "label": "新学年迎新",
+       "note": "原稿：2026/8 迎新"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "服务不是一行字 · 三条可查",
+     "items": [
+      {
+       "text": "从打扫教学楼做起"
+      },
+      {
+       "text": "在赛场承担裁判与秩序保障"
+      },
+      {
+       "text": "2026/8 担任摄影组长记录活动"
+      }
+     ]
+    }
+   ],
+   "conclusion": "让服务从一个人的完成，变成一群人的共振",
+   "conclusion_label": "集体共振",
+   "conclusion_tone": "red",
+   "nav": 1
+  },
+  {
+   "type": "chapter",
+   "n": "03",
+   "kicker": "CHAPTER",
+   "title": "组织活动 · 从幕后到一线",
+   "desc": "学年服务运动会、莱院晚会、毕业典礼等十余项活动，承担宣传与影像记录。",
+   "points": [
+    "运动会 / 晚会 / 毕业典礼",
+    "负责编辑推文，承担宣传",
+    "2026/8 担任摄影组长记录活动",
+    "2026/8 迎新"
+   ],
+   "section": "组织活动"
+  },
+  {
+   "type": "content",
+   "no": "04",
+   "title": "从幕后记录到一线服务",
+   "sub": "原稿第 11 页活动现场 3 张 · 时间线与组织动作",
+   "judgement": {
+    "text": "从幕后记录到一线服务，我在行动中找到价值",
+    "highlights": [
+     "找到价值"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 1.85,
+     "label": "原稿第 11 页 · 演讲 / 晚会 / 宣传展板",
+     "caption_h": 0.22,
+     "spare_label": "3 张",
+     "spare_note": "原稿同页文字：p11 从个体丰盈 ｜ 加入多媒体工作部 寒假社会实践 莱大夏令营 ｜ • 2025/9 • 学年共服务运动会，莱院晚会， 毕业典礼等大小十余项活动拍摄",
+     "note": "原稿第 11 页配图共 3 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      11
+     ],
+     "items": [
+      {
+       "file": "figs_all/p11_x4016.jpg",
+       "src_id": "p11_x4016",
+       "source_page": 11,
+       "caption": "p11·1"
+      },
+      {
+       "file": "figs_all/p11_x4073.jpg",
+       "src_id": "p11_x4073",
+       "source_page": 11,
+       "caption": "p11·2"
+      },
+      {
+       "file": "figs_all/p11_x4130.jpg",
+       "src_id": "p11_x4130",
+       "source_page": 11,
+       "caption": "p11·3"
+      }
+     ]
+    },
+    {
+     "type": "matrix",
+     "h": 1.55,
+     "groups": [
+      {
+       "tone": "main",
+       "items": [
+        {
+         "title": "活动保障",
+         "text": "运动会 / 晚会 / 毕业典礼"
+        },
+        {
+         "title": "宣传编辑",
+         "text": "负责编辑推文"
+        },
+        {
+         "title": "影像记录",
+         "text": "2026/8 摄影组长"
+        },
+        {
+         "title": "迎新服务",
+         "text": "2026/8 迎新"
+        }
+       ]
+      },
+      {
+       "tone": "pale",
+       "items": [
+        {
+         "title": "2025/9",
+         "text": "学年起服务各类活动"
+        },
+        {
+         "title": "2025/11",
+         "text": "赴西炮台红色实践"
+        },
+        {
+         "title": "2026/5",
+         "text": "赴营口红色实践"
+        },
+        {
+         "title": "2026/8",
+         "text": "访问莱斯特大学"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "10+",
+       "unit": "项",
+       "label": "学年活动服务",
+       "note": "原稿：十余项活动"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "摄影组长",
+       "note": "原稿：2026/8 访问期间"
+      },
+      {
+       "value": "1",
+       "unit": "条",
+       "label": "宣传阵地",
+       "note": "原稿：负责编辑推文"
+      }
+     ]
+    }
+   ],
+   "conclusion": "从记录到组织，把集体需要放进自己的时间表",
+   "conclusion_label": "组织担当",
+   "conclusion_tone": "red",
+   "nav": 2
+  },
+  {
+   "type": "chapter",
+   "n": "04",
+   "kicker": "CHAPTER",
+   "title": "扎根突围 · 学业与赛场",
+   "desc": "专业前 7%、加权绩点 3.64198；从课程成绩到竞赛科创，再到国际交流。",
+   "points": [
+    "专业前 7%；加权绩点 3.64198",
+    "解析几何 100 分等 10 门课程",
+    "国家级奖项等各级 4 项、科创项目 7 项",
+    "2026/8 莱斯特大学 English for STEM 夏令营"
+   ],
+   "section": "扎根突围"
+  },
+  {
+   "type": "content",
+   "no": "05",
+   "title": "把普通日子，练成突围底气",
+   "sub": "专业前 7% · 加权绩点 3.64198 · 四级首考 637 / 六级首考 544",
+   "judgement": {
+    "text": "课程成绩不是终点，是把方法带进真实问题的起点",
+    "highlights": [
+     "带进真实问题"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "table",
+     "h": 1.95,
+     "columns": [
+      "课程",
+      "成绩",
+      "课程",
+      "成绩"
+     ],
+     "widths": [
+      4.0,
+      1.2,
+      4.0,
+      1.2
+     ],
+     "rows": [
+      [
+       "解析几何",
+       "100",
+       "大学英语 3",
+       "90"
+      ],
+      [
+       "程序设计与算法语言 2",
+       "98",
+       "中国近代史概论",
+       "89"
+      ],
+      [
+       "数学科学导论",
+       "98",
+       "大学英语 1",
+       "88"
+      ],
+      [
+       "程序设计与算法语言 1",
+       "97",
+       "大学英语 2",
+       "88"
+      ],
+      [
+       "人工智能概论",
+       "90",
+       "学术英语",
+       "87"
+      ]
+     ],
+     "highlights": [
+      "100",
+      "98",
+      "97",
+      "90"
+     ],
+     "note": "课程按原稿两表合并；绩点与排名为原稿口径"
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "3.64198",
+       "unit": "",
+       "label": "加权绩点",
+       "note": "原稿：专业前 7%"
+      },
+      {
+       "value": "637",
+       "unit": "分",
+       "label": "四级首考",
+       "note": "原稿：四级首考 637"
+      },
+      {
+       "value": "544",
+       "unit": "分",
+       "label": "六级首考",
+       "note": "原稿：六级首考 544"
+      }
+     ]
+    },
+    {
+     "type": "photo_grid",
+     "h": 1.45,
+     "label": "原稿第 4 页 · 错题与笔记（3 张）",
+     "caption_h": 0.22,
+     "spare_label": "3 张",
+     "spare_note": "原稿同页文字：p04 184份 ｜ 课内外手写笔记 184份 前 7% 从一页页错题，练出一身底气 ｜ 01 扎根 02 突围 03 破题 04 担当 扎根 · 专业学习",
+     "note": "原稿第 04 页配图共 3 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      4
+     ],
+     "items": [
+      {
+       "file": "figs_all/p04_x1303.jpg",
+       "src_id": "p04_x1303",
+       "source_page": 4,
+       "caption": "p04·1"
+      },
+      {
+       "file": "figs_all/p04_x1304.jpg",
+       "src_id": "p04_x1304",
+       "source_page": 4,
+       "caption": "p04·2"
+      },
+      {
+       "file": "figs_all/p04_x1306.jpg",
+       "src_id": "p04_x1306",
+       "source_page": 4,
+       "caption": "p04·3"
+      }
+     ]
+    }
+   ],
+   "conclusion": "先扎稳课堂，再把课堂里的方法带进真实问题",
+   "conclusion_label": "学业基础",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "content",
+   "no": "06",
+   "title": "一页页错题，练出一身底气",
+   "sub": "原稿第 4 页其余 10 张学习过程配图，全部保留",
+   "judgement": {
+    "text": "把难题练成底气，靠的是一页页可回看的记录",
+    "highlights": [
+     "一页页可回看"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 3.35,
+     "label": "原稿第 4 页 · 专业学习证据墙（10 张全量落位）",
+     "caption_h": 0.22,
+     "spare_label": "一张未删",
+     "spare_note": "原稿同页文字：p04 184份 ｜ 课内外手写笔记 184份 前 7% 从一页页错题，练出一身底气 ｜ 01 扎根 02 突围 03 破题 04 担当 扎根 · 专业学习",
+     "note": "原稿第 04 页配图共 10 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      4
+     ],
+     "items": [
+      {
+       "file": "figs_all/p04_x1402.jpg",
+       "src_id": "p04_x1402",
+       "source_page": 4,
+       "caption": "p04·1"
+      },
+      {
+       "file": "figs_all/p04_x1405.jpg",
+       "src_id": "p04_x1405",
+       "source_page": 4,
+       "caption": "p04·2"
+      },
+      {
+       "file": "figs_all/p04_x1406.jpg",
+       "src_id": "p04_x1406",
+       "source_page": 4,
+       "caption": "p04·3"
+      },
+      {
+       "file": "figs_all/p04_x1407.jpg",
+       "src_id": "p04_x1407",
+       "source_page": 4,
+       "caption": "p04·4"
+      },
+      {
+       "file": "figs_all/p04_x1408.jpg",
+       "src_id": "p04_x1408",
+       "source_page": 4,
+       "caption": "p04·5"
+      },
+      {
+       "file": "figs_all/p04_x1410.jpg",
+       "src_id": "p04_x1410",
+       "source_page": 4,
+       "caption": "p04·6"
+      },
+      {
+       "file": "figs_all/p04_x1411.jpg",
+       "src_id": "p04_x1411",
+       "source_page": 4,
+       "caption": "p04·7"
+      },
+      {
+       "file": "figs_all/p04_x1412.jpg",
+       "src_id": "p04_x1412",
+       "source_page": 4,
+       "caption": "p04·8"
+      },
+      {
+       "file": "figs_all/p04_x1413.jpg",
+       "src_id": "p04_x1413",
+       "source_page": 4,
+       "caption": "p04·9"
+      },
+      {
+       "file": "figs_all/p04_x1414.png",
+       "src_id": "p04_x1414",
+       "source_page": 4,
+       "caption": "p04·10"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "学习方法 · 三条原稿口径",
+     "items": [
+      {
+       "text": "把错题整理成可回看的笔记"
+      },
+      {
+       "text": "课程成绩与绩点口径按原稿列示"
+      },
+      {
+       "text": "在真实问题中复用课堂方法"
+      }
+     ]
+    }
+   ],
+   "conclusion": "学习过程本身，就是最扎实的一份证据",
+   "conclusion_label": "学习过程",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "content",
+   "no": "07",
+   "title": "荣誉与奖项 · 含 2 个新增预留位",
+   "sub": "原稿第 6 页证书 / 专利配图 3 张 · 新增奖项只留空位",
+   "judgement": {
+    "text": "奖项是结果的记录，新增两项留白等本人补全",
+    "highlights": [
+     "新增两项留白"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "matrix",
+     "h": 1.45,
+     "groups": [
+      {
+       "tone": "main",
+       "items": [
+        {
+         "title": "大连理工大学二等奖学金",
+         "text": "校级奖学金"
+        },
+        {
+         "title": "大连理工大学优秀大学生",
+         "text": "校级荣誉称号"
+        },
+        {
+         "title": "社会实践奖",
+         "text": "绩点 3.0（原稿口径）"
+        },
+        {
+         "title": "创新创业奖",
+         "text": "绩点 3.0（原稿口径）"
+        }
+       ]
+      },
+      {
+       "tone": "pale",
+       "items": [
+        {
+         "title": "2025-2026 学年团支部推优",
+         "text": "组织培养"
+        },
+        {
+         "title": "寒假社会实践先进个人",
+         "text": "校级表彰"
+        },
+        {
+         "title": "新增奖项 ①  ＿＿＿＿＿＿",
+         "text": "预留位 · 名称由本人填写"
+        },
+        {
+         "title": "新增奖项 ②  ＿＿＿＿＿＿",
+         "text": "预留位 · 名称由本人填写"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "4",
+       "unit": "项",
+       "label": "国家级奖项等各级",
+       "note": "原稿：各级奖项 4 项"
+      },
+      {
+       "value": "7",
+       "unit": "项",
+       "label": "科创项目",
+       "note": "原稿：科创项目 7 项"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "国家专利申请",
+       "note": "原稿：专利已提交申请"
+      }
+     ]
+    },
+    {
+     "type": "photo_grid",
+     "h": 2.05,
+     "label": "原稿第 6 页 · 证书与项目配图（3 张）",
+     "caption_h": 0.22,
+     "spare_label": "3 张",
+     "spare_note": "原稿同页文字：p06 第一次站上赛场，也第一次看见更大的自己 ｜ 4项 ｜ 国家专利 已提交申请",
+     "note": "原稿第 06 页配图共 3 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      6
+     ],
+     "items": [
+      {
+       "file": "figs_all/p06_x1614.jpg",
+       "src_id": "p06_x1614",
+       "source_page": 6,
+       "caption": "p06·1"
+      },
+      {
+       "file": "figs_all/p06_x1658.jpg",
+       "src_id": "p06_x1658",
+       "source_page": 6,
+       "caption": "p06·2"
+      },
+      {
+       "file": "figs_all/p06_x1660.jpg",
+       "src_id": "p06_x1660",
+       "source_page": 6,
+       "caption": "p06·3"
+      }
+     ]
+    }
+   ],
+   "conclusion": "已知奖项照原稿列示，新增两项保留空位，不替本人补写名称",
+   "conclusion_label": "奖项口径",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "content",
+   "no": "08",
+   "title": "把课堂里的方法，带进真实问题",
+   "sub": "原稿第 7 页统计建模 / 专利 / 揭榜挂帅配图 3 张",
+   "judgement": {
+    "text": "从课堂方法到真实问题，让每一步都有落点",
+    "highlights": [
+     "真实问题"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 2.2,
+     "label": "原稿第 7 页 · 研究过程与结果截图（3 张）",
+     "caption_h": 0.22,
+     "spare_label": "3 张",
+     "spare_note": "原稿同页文字：p07 把课堂里的方法，带进真实问题 ｜ 把课堂里的方法，带进真实问题 ｜ 01 统计建模",
+     "note": "原稿第 07 页配图共 3 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      7
+     ],
+     "items": [
+      {
+       "file": "figs_all/p07_x3224.jpg",
+       "src_id": "p07_x3224",
+       "source_page": 7,
+       "caption": "p07·1"
+      },
+      {
+       "file": "figs_all/p07_x3225.jpg",
+       "src_id": "p07_x3225",
+       "source_page": 7,
+       "caption": "p07·2"
+      },
+      {
+       "file": "figs_all/p07_x3234.jpg",
+       "src_id": "p07_x3234",
+       "source_page": 7,
+       "caption": "p07·3"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "5",
+       "unit": "项",
+       "label": "参与研究",
+       "note": "原稿：参与研究 5 项"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "专利申请",
+       "note": "原稿：专利申请 1 项"
+      },
+      {
+       "value": "700+",
+       "unit": "家",
+       "label": "上市企业样本",
+       "note": "原稿：700 余家上市企业样本"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "把方法带进真实问题 · 四条",
+     "items": [
+      {
+       "text": "统计建模：设计搜索算法，整理 1993-2025 年 700 余家上市企业碳排放数据"
+      },
+      {
+       "text": "专利申请：正畸场景中的 3D 网格算法优化"
+      },
+      {
+       "text": "C++ 几何库底座：Vector、Matrix、BBox、Bspline 等基本类"
+      },
+      {
+       "text": "BI 平台分析违约率、负载率并给出可落地建议（评审中）"
+      }
+     ]
+    }
+   ],
+   "conclusion": "把方法写进真实问题，才算把课堂学完",
+   "conclusion_label": "破题路径",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "content",
+   "no": "09",
+   "title": "带着一身底气，走向更大的舞台",
+   "sub": "原稿第 8 页全国大学生英语竞赛备赛配图 5 张",
+   "judgement": {
+    "text": "把焦虑拆成四步，把四步练成结果",
+    "highlights": [
+     "四步练成结果"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 2.35,
+     "label": "原稿第 8 页 · 真题 / 复盘 / 成绩表（5 张全量落位）",
+     "caption_h": 0.22,
+     "spare_label": "5 张",
+     "spare_note": "原稿同页文字：p08 带着一身底气 ｜ 插图位置 真题试卷 / 失分标记 ｜ 01 摸清差距",
+     "note": "原稿第 08 页配图共 5 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      8
+     ],
+     "items": [
+      {
+       "file": "figs_all/p08_x3340.jpg",
+       "src_id": "p08_x3340",
+       "source_page": 8,
+       "caption": "p08·1"
+      },
+      {
+       "file": "figs_all/p08_x3341.jpg",
+       "src_id": "p08_x3341",
+       "source_page": 8,
+       "caption": "p08·2"
+      },
+      {
+       "file": "figs_all/p08_x3342.jpg",
+       "src_id": "p08_x3342",
+       "source_page": 8,
+       "caption": "p08·3"
+      },
+      {
+       "file": "figs_all/p08_x3343.jpg",
+       "src_id": "p08_x3343",
+       "source_page": 8,
+       "caption": "p08·4"
+      },
+      {
+       "file": "figs_all/p08_x3346.png",
+       "src_id": "p08_x3346",
+       "source_page": 8,
+       "caption": "p08·5"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "128.5",
+       "unit": "分",
+       "label": "2026 NECCS（C 类）",
+       "note": "原稿成绩表：晋级决赛"
+      },
+      {
+       "value": "10",
+       "unit": "年",
+       "label": "真题复盘",
+       "note": "原稿：复盘近 10 年真题"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "决赛国家一等奖",
+       "note": "原稿：决赛国家一等奖"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "备赛四步 · 原稿口径",
+     "items": [
+      {
+       "text": "真题复盘与词汇积累，把焦虑变成计划"
+      },
+      {
+       "text": "初赛校第二 / 盘锦校区第一，晋级决赛"
+      },
+      {
+       "text": "用英语理解专业内容，了解文化异同"
+      },
+      {
+       "text": "走进日常场景主动交流，传播中国声音"
+      }
+     ]
+    }
+   ],
+   "conclusion": "把赛场上的英语，带进下一程的真实场景",
+   "conclusion_label": "英语竞赛",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "content",
+   "no": "10",
+   "title": "把赛场上的英语，带进国际交流",
+   "sub": "原稿第 9 页莱斯特大学交流配图 4 张",
+   "judgement": {
+    "text": "走向更广阔的世界，也把中国声音带出去",
+    "highlights": [
+     "更广阔的世界"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 2.35,
+     "label": "原稿第 9 页 · 莱斯特大学与课堂交流（4 张）",
+     "caption_h": 0.22,
+     "spare_label": "4 张",
+     "spare_note": "原稿同页文字：p09 依托学院国际化特色 ｜ 依托学院国际化特色 走向更广阔的世界 ｜ 通过真题复盘和词汇积累，练习读懂问题、说清想法。",
+     "note": "原稿第 09 页配图共 4 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      9
+     ],
+     "items": [
+      {
+       "file": "figs_all/p09_x3509.jpg",
+       "src_id": "p09_x3509",
+       "source_page": 9,
+       "caption": "p09·1"
+      },
+      {
+       "file": "figs_all/p09_x3522.jpg",
+       "src_id": "p09_x3522",
+       "source_page": 9,
+       "caption": "p09·2"
+      },
+      {
+       "file": "figs_all/p09_x3523.jpg",
+       "src_id": "p09_x3523",
+       "source_page": 9,
+       "caption": "p09·3"
+      },
+      {
+       "file": "figs_all/p09_x3524.png",
+       "src_id": "p09_x3524",
+       "source_page": 9,
+       "caption": "p09·4"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "1",
+       "unit": "次",
+       "label": "English for STEM",
+       "note": "原稿：2026/8 夏令营"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "晋级决赛",
+       "note": "原稿：NECCS 决赛资格"
+      },
+      {
+       "value": "1",
+       "unit": "项",
+       "label": "摄影组长",
+       "note": "原稿：担任摄影组长"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "三段递进 · 从赛场到世界",
+     "items": [
+      {
+       "text": "依托学院国际化特色走向更广阔的世界"
+      },
+      {
+       "text": "用英语理解专业内容，了解文化异同"
+      },
+      {
+       "text": "走进日常场景主动交流，传播中国声音"
+      },
+      {
+       "text": "2026/8 访问英国莱斯特大学"
+      }
+     ]
+    }
+   ],
+   "conclusion": "依托学院国际化特色，把能力带到更大的场景里",
+   "conclusion_label": "国际交流",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "content",
+   "no": "11",
+   "title": "原稿视觉素材索引 · 一张未删",
+   "sub": "封面 / 章节页 / 结束页的渐变、弧线、横幅与笔刷共 5 张",
+   "judgement": {
+    "text": "用户原稿的每一张图，都在这份重排稿里有位置",
+    "highlights": [
+     "每一张图"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 2.35,
+     "label": "原稿版式素材 · 背景 / 装饰条 / 笔刷（5 张全量落位）",
+     "caption_h": 0.22,
+     "spare_label": "一张未删",
+     "spare_note": "原稿同页文字：p01 从零到闪耀｜国家奖学金答辩 ｜ 专业班级 ｜ 数理基础科学 2503 陈杭喆 / p02 01 ｜ 01 ｜ 扎根 / p13 从零到闪耀，下一程仍在路上 ｜ 从零到闪耀，下一程仍在路上 奋斗不止 ｜ 停 追梦不",
+     "note": "原稿第 01、02、13 页配图共 5 张，全部保留，遗漏 0 张。\n按真实宽高比自适应排布：横图占宽格、竖图占窄格、超宽横幅独自成行；不拉伸、不留白、裁剪量为 0。\n图注只写原稿页码，未标注的地点、人物与奖项不擅自指认。",
+     "source_pages": [
+      1,
+      2,
+      13
+     ],
+     "items": [
+      {
+       "file": "figs_all/p01_x0009.jpg",
+       "src_id": "p01_x0009",
+       "source_page": 1,
+       "caption": "p01·1"
+      },
+      {
+       "file": "figs_all/p01_x0011.jpg",
+       "src_id": "p01_x0011",
+       "source_page": 1,
+       "caption": "p01·2"
+      },
+      {
+       "file": "figs_all/p02_x0111.jpg",
+       "src_id": "p02_x0111",
+       "source_page": 2,
+       "caption": "p02·3"
+      },
+      {
+       "file": "figs_all/p02_x0113.jpg",
+       "src_id": "p02_x0113",
+       "source_page": 2,
+       "caption": "p02·4"
+      },
+      {
+       "file": "figs_all/p13_x4477.png",
+       "src_id": "p13_x4477",
+       "source_page": 13,
+       "caption": "p13·5"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "53",
+       "unit": "张",
+       "label": "原稿有效图片",
+       "note": "原稿清单 53 张"
+      },
+      {
+       "value": "13",
+       "unit": "页",
+       "label": "原稿 PDF",
+       "note": "原稿共 13 页"
+      },
+      {
+       "value": "0",
+       "unit": "张",
+       "label": "未落位图片",
+       "note": "体检逐张核对"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "h": 1.15,
+     "head": "全量落位规则 · 三条",
+     "items": [
+      {
+       "text": "内容图按原稿页归属分到对应主题页"
+      },
+      {
+       "text": "版式素材集中索引页，不因「只是装饰」删除"
+      },
+      {
+       "text": "图注只写原稿页码，不擅自指认地点与人物"
+      }
+     ]
+    }
+   ],
+   "conclusion": "少一张都不算落实了原稿，这一页用来收尾核对",
+   "conclusion_label": "图片完整性",
+   "conclusion_tone": "red",
+   "nav": 3
+  },
+  {
+   "type": "end",
+   "title": "奋斗不止，追梦不停歇",
+   "subtitle": "从零到闪耀，下一程仍在路上 · 愿以持续生长，回应每一份期待",
+   "points": [
+    "思想建设 · 志愿服务 · 组织活动",
+    "专业前 7%，加权绩点 3.64198",
+    "累计志愿服务 25 场",
+    "原稿 53 张配图全部落位"
+   ]
+  }
+ ]
+}

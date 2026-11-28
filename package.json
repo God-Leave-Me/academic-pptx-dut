@@ -1,0 +1,23 @@
+{
+  "name": "@local/academic-pptx-dut",
+  "version": "3.6.0",
+  "private": true,
+  "type": "module",
+  "description": "蓝白学术风 PPT 技能包（DUT Version），打包为 DeepSeek Harness 插件。",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "skill"
+  ]
+}

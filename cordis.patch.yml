@@ -1,0 +1,14 @@
+# academic-pptx-dut — DeepSeek Harness 插件 patch
+# 安装本 bundle 后，会把内置技能 `skill/academic-pptx-dut` 注册为一个独立的
+# DSH 技能提供商（providerName: academic-pptx-dut），并提供一个可识别的 Host 行。
+- insert:
+    - id: academic-pptx-dut
+      name: '@local/academic-pptx-dut'
+      config: {}
+    - id: academic-pptx-dut-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: academic-pptx-dut
+        includeDefaultRoots: false
+        customSkillDirs:
+          - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@local/academic-pptx-dut/package.json')), 'skill/academic-pptx-dut')

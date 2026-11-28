@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Academic PPTX (DUT Version)",
+    "description": "Blue-white academic-style PowerPoint skill: generates native, editable 16:9 PPTX for thesis defense, midterm/final review, group meetings, literature reports, and academic talks. Includes a high-density academic tier (DUT blue default, embedded Source Han Serif CN Heavy + Tencent Sans W7 fonts) and the original-fidelity tier for user-uploaded source PPTX/PDF (full image placement, zero generated images, correct sizes, content-matched captions). Asks the user to pick palette and layout before delivery.",
+    "detail": "docs/DETAIL.md"
+  }
+}

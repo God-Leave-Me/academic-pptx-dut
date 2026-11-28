@@ -1,0 +1,21 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.eggs/
+*.egg-info/
+
+# Outputs / temp
+*.pptx
+*.pdf
+out/
+dist/
+build/
+/tmp/
+*.contact-sheet.png

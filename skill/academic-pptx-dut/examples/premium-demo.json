@@ -1,0 +1,743 @@
+{
+ "theme": "dut-blue",
+ "fonts": {
+  "display": "TencentSans W7",
+  "body": "Source Han Serif CN Heavy"
+ },
+ "layout_profile": "dense",
+ "title": "非洲企鹅海上声通信效能建模",
+ "meta": {
+  "institution": "大连理工大学",
+  "footer_org": "大连理工大学 · 2026 APMCM Problem C",
+  "logo_label": "占位",
+  "nav": [
+   "01 背景",
+   "02 方法",
+   "03 结果",
+   "04 结论"
+  ],
+  "nav_style": "slim",
+  "logo": "@/dut/dut-emblem-vector.png",
+  "logo_white": "@/dut/dut-emblem-vector-white.png",
+  "lockup": "@/dut/dut-lockup-blue.png",
+  "footer_section": false,
+  "author": "GodLeaveMe",
+  "image_fit": "smart",
+  "source_images": [
+   "@/premium/data.png",
+   "@/premium/fpeak.png",
+   "@/premium/fidelity.png",
+   "@/premium/response.png",
+   "@/premium/efficacy.png",
+   "@/premium/cv.png"
+  ],
+  "source_manifest": "premium-layout.json",
+  "declared_assets": [
+   "@/dut/dut-emblem-vector.png",
+   "@/dut/dut-emblem-vector-white.png",
+   "@/dut/dut-lockup-blue.png"
+  ],
+  "no_generated_images": true
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "学位论文答辩",
+   "title": "非洲企鹅海上声通信\n效能建模",
+   "subtitle": "基于声学保真度与配对播放实验的四段链路",
+   "en": "Modelling Marine Acoustic Communication Efficacy in African Penguins · 2026 APMCM Problem C",
+   "info": [
+    "汇报人：＿＿＿",
+    "指导教师：＿＿＿",
+    "专业：＿＿＿",
+    "2026 年 11 月"
+   ],
+   "strap": "11 组实测数据为唯一数据源 · 全部数值经同一套可复现管线锁定"
+  },
+  {
+   "type": "toc",
+   "word": "汇报提纲",
+   "word_en": "CONTENTS",
+   "desc": "四问共享一条证据链。",
+   "items": [
+    {
+     "n": "01",
+     "title": "研究背景与数据基础",
+     "desc": "种群危机、11 组 CSV 与建模口径"
+    },
+    {
+     "n": "02",
+     "title": "四问串联的证据链",
+     "desc": "从可分性判断到管理方向的管线"
+    },
+    {
+     "n": "03",
+     "title": "核心结果与稳健性",
+     "desc": "分类、传播、响应、效能四段数值"
+    },
+    {
+     "n": "04",
+     "title": "结论、边界与后续",
+     "desc": "三条结论、两类局限与标定路径"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": "01",
+   "kicker": "CHAPTER",
+   "title": "研究背景与科学问题",
+   "desc": "海上可视条件受限使声通信成为个体联系与觅食群集结的主要通道。本部分交代数据来源、样本不均衡与四段链路的建模口径。",
+   "points": [
+    "11 组 CSV 的记录规模与口径冻结",
+    "七个距离档的样本不均衡处理",
+    "定义性线索不进入连续特征分类器"
+   ],
+   "section": "研究框架"
+  },
+  {
+   "type": "content",
+   "nav": 0,
+   "no": "01",
+   "title": "11 组实测数据构成唯一事实来源",
+   "sub": "种群年均下降约 8%，IUCN 列为极危；未使用任何外部实证文献的数值",
+   "judgement": {
+    "text": "声通信效能研究首先要回答：信号能传多远？听到后是否响应？",
+    "highlights": [
+     "信号能传多远？听到后是否响应？"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "quote",
+     "h": 0.52,
+     "text": "播放实验的同类难题：未响应不等于未感知，需以 60 s 右删失口径处理",
+     "highlights": [
+      "未响应不等于未感知"
+     ]
+    },
+    {
+     "type": "split_dense",
+     "weight": 1.5,
+     "head": "数据侧 · 记录与结构",
+     "points": [
+      "108 条叫声声学测量（Data01）",
+      "278 条播放实验记录（Data02）",
+      "17 550 个传播相关系数（Data03–11）",
+      "七个距离档 4–256 m，公比 2",
+      "4–16 m 各 300 样本，128 m 仅 190–230"
+     ],
+     "file": "@/premium/data.png",
+     "caption": "图 1  |  三类 CSV 的记录规模（纵轴对数，按原文数值重绘）",
+     "src_id": "p04_data",
+     "source_page": 4
+    },
+    {
+     "type": "num_list",
+     "weight": 1,
+     "head": "口径侧 · 四个冻结项",
+     "items": [
+      {
+       "text": "三通道相关等权合成声学保真度"
+      },
+      {
+       "text": "播放实验按 139 组配对处理"
+      },
+      {
+       "text": "未响应按 60 s 观测窗右删失"
+      },
+      {
+       "text": "全部数值经 SHA-256 锁定输出"
+      }
+     ]
+    }
+   ],
+   "conclusion": "数据规模与结构决定四段链路必须逐段冻结口径，而非各自重新估计",
+   "conclusion_label": "研究定位"
+  },
+  {
+   "type": "content",
+   "nav": 1,
+   "no": "02",
+   "title": "四问不是四道习题，而是同一条链路",
+   "sub": "先讲信号 → 群体：以数据－模型联合驱动，从单条叫声逐级扩展到群体效能",
+   "judgement": {
+    "text": "构建「声学结构—传播退化—行为响应—通信效能」耦合分析框架",
+    "highlights": [
+     "耦合分析框架"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "three_step",
+     "weight": 1,
+     "items": [
+      {
+       "title": "声学结构测度与检验",
+       "file": "@/premium/fpeak.png",
+       "text": "9 项测度、Kruskal–Wallis、按日期分组 CV",
+       "src_id": "p05_fpeak",
+       "source_page": 5,
+       "caption": "p05 原稿配图 · 声学结构测度与检验"
+      },
+      {
+       "title": "保真度衰减与阈值反解",
+       "file": "@/premium/fidelity.png",
+       "text": "三通道合成、SNR 衰减、阈值反解",
+       "src_id": "p08_fidelity",
+       "source_page": 8,
+       "caption": "p08 原稿配图 · 合成声学保真度衰减"
+      },
+      {
+       "title": "配对响应与效能汇总",
+       "file": "@/premium/response.png",
+       "text": "139 组配对、8 种行为组合、效能指数",
+       "src_id": "p11_response",
+       "source_page": 11,
+       "caption": "p11 原稿配图 · 139 组配对播放实验响应率"
+      }
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.1,
+     "items": [
+      {
+       "value": "7",
+       "unit": "档距离",
+       "label": "传播实验覆盖 4–256 m",
+       "note": "公比 2；各档有效样本数不等"
+      },
+      {
+       "value": "0.479",
+       "unit": "macro-F1",
+       "label": "最优分类器",
+       "note": "按观测日期分组 5 折，95% CI 0.371–0.601"
+      },
+      {
+       "value": "400",
+       "unit": "次",
+       "label": "参数不确定度传播",
+       "note": "tv 居首频率 0.985"
+      }
+     ]
+    }
+   ],
+   "conclusion": "前一段输出冻结为机器可核验的结果表，避免重复估计引入口径漂移",
+   "conclusion_label": "核心观点"
+  },
+  {
+   "type": "chapter",
+   "n": "02",
+   "kicker": "CHAPTER",
+   "title": "核心结果与稳健性",
+   "desc": "按观测日期分组交叉验证、10 行块重抽样与 400 次参数不确定度传播，给出四段链路的可核验数值及其适用边界。",
+   "points": [
+    "分类精度低于 0.5 是实质结论",
+    "远端残留相关度排除纯指数形态",
+    "严格阈值下距离排序发生反转"
+   ],
+   "section": "研究框架"
+  },
+  {
+   "type": "content",
+   "nav": 2,
+   "no": "03",
+   "title": "撇开定义性标志，连续测度难以可靠分类",
+   "sub": "9 项测度作 Kruskal–Wallis 检验；按观测日期分组 5 折交叉验证",
+   "judgement": {
+    "text": "研究背景：连续测度为什么「分不开」——定义性线索与测量量必须分开",
+    "highlights": [
+     "「分不开」"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "paper_card",
+     "weight": 1.45,
+     "head": "数据源卡 · 全文主线",
+     "file": "@/premium/cv.png",
+     "fields": [
+      {
+       "label": "期刊",
+       "value": "2026 APMCM Problem C 建模全文"
+      },
+      {
+       "label": "类型",
+       "value": "声学保真度 + 配对播放实验"
+      },
+      {
+       "label": "差异检验",
+       "value": "Fpeak H=12.28，Holm-p=0.019"
+      },
+      {
+       "label": "线索",
+       "value": "F02 仅 tv 有；脉冲率在 flat 缺失"
+      },
+      {
+       "label": "口径",
+       "value": "连续测度分类器剔除定义性标志"
+      }
+     ],
+     "src_id": "p07_cv",
+     "source_page": 7,
+     "caption": "p07 原稿配图 · 按观测日期分组交叉验证"
+    },
+    {
+     "type": "num_list",
+     "weight": 1,
+     "head": "泛化验证 · 三个模型",
+     "items": [
+      {
+       "text": "线性判别分析 0.479 为最优",
+       "highlights": [
+        "0.479"
+       ]
+      },
+      {
+       "text": "随机森林 0.409；多项 logit 0.312"
+      },
+      {
+       "text": "时长、四分位频率与脉冲率均不显著"
+      },
+      {
+       "text": "低于 0.5 的结果是本问的实质结论"
+      }
+     ]
+    }
+   ],
+   "conclusion": "自下而上建模：向下承接单条叫声的声学细节，向上汇总群体通信效能",
+   "conclusion_label": "研究定位"
+  },
+  {
+   "type": "content",
+   "nav": 2,
+   "no": "04",
+   "title": "远端残留相关度排除纯指数衰减形态",
+   "sub": "三通道等权合成 Fc(d)，含地板项的 SNR 衰减可反解阈值距离",
+   "judgement": {
+    "text": "理论基础：自底向上 + 机理仿真，把单体结构与群体响应耦合",
+    "highlights": [
+     "自底向上 + 机理仿真"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "figure",
+     "h": 2.78,
+     "file": "@/premium/fidelity.png",
+     "caption": "Fig. 1  |  合成声学保真度衰减（原文图，横轴 log2 距离）",
+     "tag": "原文图",
+     "src_id": "p08_fidelity",
+     "source_page": 8
+    },
+    {
+     "type": "num_list",
+     "weight": 1,
+     "head": "怎么读 / 看到什么 / 说明什么",
+     "items": [
+      {
+       "text": "点为各距离实测均值带误差棒，实线为 SNR 拟合"
+      },
+      {
+       "text": "4–16 m 平台（tv 0.758→0.798→0.698）"
+      },
+      {
+       "text": "128–256 m 陡降；256 m 仍保留 0.14–0.37"
+      },
+      {
+       "text": "纯指数远端趋零，与实测矛盾，故含地板项"
+      }
+     ]
+    }
+   ],
+   "conclusion": "地板项对应背景相关，参数分别对应衰减尺度距离与形状指数",
+   "conclusion_label": "核心观点"
+  },
+  {
+   "type": "content",
+   "nav": 2,
+   "no": "05",
+   "title": "严格阈值下 tv 与 mod 的距离排序反转",
+   "sub": "τ 由 0.5 提至 0.6，三类降幅 −39.0%、−46.0%、−66.4%",
+   "judgement": {
+    "text": "阈值效应：严格判据重塑距离排序，建模口径必须同时容纳两类叫声",
+    "highlights": [
+     "距离排序"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "table",
+     "h": 2.2,
+     "columns": [
+      "口径",
+      "flat",
+      "mod",
+      "tv"
+     ],
+     "widths": [
+      1.6,
+      1,
+      1,
+      1
+     ],
+     "rows": [
+      [
+       "τ=0.5 距离（m）",
+       "68.80",
+       "131.54",
+       "226.81"
+      ],
+      [
+       "τ=0.6 距离（m）",
+       "41.99",
+       "70.97",
+       "76.26"
+      ],
+      [
+       "效能指数 E",
+       "0.045",
+       "0.242",
+       "0.374"
+      ],
+      [
+       "环形等效半径（m）",
+       "75.73",
+       "148.90",
+       "216.51"
+      ]
+     ],
+     "highlights": [
+      "226.81",
+      "0.374",
+      "216.51"
+     ],
+     "note": "口径：τ=0.5、N=8、d=100 m、无附加衰减；tv 在 τ=0.5 的 10 行块重抽样区间 194.94–296.63 m"
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.05,
+     "items": [
+      {
+       "value": "0.647",
+       "unit": "响应率",
+       "label": "真声组",
+       "note": "对照 0.129；139 组配对设计"
+      },
+      {
+       "value": "0.518",
+       "unit": "配对差",
+       "label": "95% CI 0.432–0.604",
+       "note": "精确 p = 7.7×10⁻²⁰"
+      },
+      {
+       "value": "0.540",
+       "unit": "TV",
+       "label": "8 种行为组合",
+       "note": "置换 p=0.0003；对照接近行为 0/139"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "weight": 1,
+     "head": "对建模意味着什么",
+     "items": [
+      {
+       "text": "阈值提高后 tv 降幅最大（−66.4%）"
+      },
+      {
+       "text": "严格阈值下 mod 反而领先（70.97 m）"
+      },
+      {
+       "text": "未响应按右删失，不赋值为零"
+      }
+     ]
+    }
+   ],
+   "conclusion": "两类叫声承担不同信息功能，严格阈值下 tv 不再领先",
+   "conclusion_label": "核心观点"
+  },
+  {
+   "type": "content",
+   "nav": 3,
+   "no": "06",
+   "title": "效能排序稳健，噪声情景只给方向",
+   "sub": "400 次参数不确定度传播中 tv 居首频率 0.985；3–6 dB 噪声抬升使距离收缩",
+   "judgement": {
+    "text": "四个挑战：数据不均衡、阈值锚定、删失结构、情景参数未校准",
+    "highlights": [
+     "四个挑战"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "bars",
+     "h": 2.2,
+     "categories": [
+      "flat",
+      "mod",
+      "tv"
+     ],
+     "series": [
+      {
+       "name": "通信效能指数 E",
+       "values": [
+        0.045,
+        0.242,
+        0.374
+       ]
+      }
+     ],
+     "note": "τ=0.5、N=8、d=100 m；E = ρ Σw_c Σu_m q_m，全定义域积分因残差尾部发散不作政策数值"
+    },
+    {
+     "type": "matrix",
+     "weight": 1,
+     "groups": [
+      {
+       "tone": "main",
+       "items": [
+        {
+         "title": "价值 01 · 口径可复现",
+         "text": "四段输出由同一管线锁定"
+        },
+        {
+         "title": "价值 02 · 配对口径",
+         "text": "278 行还原为 139 组配对"
+        },
+        {
+         "title": "价值 03 · 删失结构",
+         "text": "区分未观测与未感知"
+        },
+        {
+         "title": "价值 04 · 效能可分解",
+         "text": "可归因到叫声与行为组合"
+        }
+       ]
+      },
+      {
+       "tone": "pale",
+       "items": [
+        {
+         "title": "局限 01 · 阈值锚点",
+         "text": "τ 为情景值，非心理物理阈值"
+        },
+        {
+         "title": "局限 02 · 情景假设",
+         "text": "噪声参数均为假设值"
+        },
+        {
+         "title": "局限 03 · 半径口径",
+         "text": "环形等效半径限 4–256 m"
+        },
+        {
+         "title": "局限 04 · 未外推",
+         "text": "未观测区间不作无标注外推"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "conclusion": "管理方向有量化依据，情景参数仍需现场标定后才能作为法规限值",
+   "conclusion_label": "研究定位"
+  },
+  {
+   "type": "content",
+   "nav": 3,
+   "no": "07",
+   "title": "三条结论各自有证据，也各自有边界",
+   "sub": "结论、适用条件与后续工作分开列出，不把推导性判断写成已证实成果",
+   "judgement": {
+    "text": "后续方向：先冻结口径，再谈跨海域推广与现场标定",
+    "highlights": [
+     "先冻结口径"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "num_cards",
+     "h": 2.05,
+     "items": [
+      {
+       "n": "01",
+       "title": "连续测度可分性有限",
+       "points": [
+        "macro-F1 0.479 为最优",
+        "定义性标志不进分类器",
+        "结论限于本数据集"
+       ]
+      },
+      {
+       "n": "02",
+       "title": "衰减含地板项",
+       "points": [
+        "256 m 残留 0.14–0.37",
+        "纯指数形态被排除",
+        "阈值距离为解析反解"
+       ]
+      },
+      {
+       "n": "03",
+       "title": "效能排序稳健",
+       "points": [
+        "tv 居首频率 0.985",
+        "噪声下距离单调收缩",
+        "半径不作政策数值"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "fig_row",
+     "weight": 1,
+     "items": [
+      {
+       "type": "figure",
+       "file": "@/premium/response.png",
+       "caption": "139 组配对播放实验的整体响应率",
+       "tag": "按原文数值重绘",
+       "src_id": "p11_response",
+       "source_page": 11
+      },
+      {
+       "type": "figure",
+       "file": "@/premium/efficacy.png",
+       "caption": "三类叫声的效能指数与等效半径",
+       "tag": "按原文数值重绘",
+       "src_id": "p11_efficacy",
+       "source_page": 11
+      }
+     ]
+    }
+   ],
+   "conclusion": "全部数值可追溯到锁定输出，管理建议仍停留在方向与相对幅度层面",
+   "conclusion_label": "核心观点"
+  },
+  {
+   "type": "content",
+   "nav": 3,
+   "no": "08",
+   "title": "六张证据图按真实比例铺排",
+   "sub": "photo_grid 比例自适应：横图占宽格、长图保完整，cover 裁剪量 0",
+   "judgement": {
+    "text": "证据图不再缩成邮票：格子宽由原图比例决定",
+    "highlights": [
+     "真实比例"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "photo_grid",
+     "h": 1.96,
+     "label": "示例稿 6 张证据图 · 按真实宽高比自适应",
+     "gap": 0.055,
+     "caption_h": 0.22,
+     "items": [
+      {
+       "file": "@/premium/data.png",
+       "caption": "图 1 记录规模",
+       "src_id": "p04_data",
+       "source_page": 4
+      },
+      {
+       "file": "@/premium/fpeak.png",
+       "caption": "图 2 声学测度",
+       "src_id": "p05_fpeak",
+       "source_page": 5
+      },
+      {
+       "file": "@/premium/fidelity.png",
+       "caption": "图 3 保真度衰减",
+       "src_id": "p08_fidelity",
+       "source_page": 8
+      },
+      {
+       "file": "@/premium/response.png",
+       "caption": "图 4 配对响应",
+       "src_id": "p11_response",
+       "source_page": 11
+      },
+      {
+       "file": "@/premium/efficacy.png",
+       "caption": "图 5 效能指数",
+       "src_id": "p11_efficacy",
+       "source_page": 11
+      },
+      {
+       "file": "@/premium/cv.png",
+       "caption": "图 6 交叉验证",
+       "src_id": "p07_cv",
+       "source_page": 7
+      }
+     ],
+     "source_pages": [
+      4,
+      5,
+      7,
+      8,
+      11
+     ]
+    },
+    {
+     "type": "stat_inline",
+     "h": 1.3,
+     "items": [
+      {
+       "value": "6",
+       "unit": "张",
+       "label": "示例图全量落位",
+       "note": "清单 6 张 / 引用 6 张 / 遗漏 0 张"
+      },
+      {
+       "value": "0",
+       "unit": "",
+       "label": "拉伸变形",
+       "note": "格子宽 = 行高 × 原图真实比例"
+      },
+      {
+       "value": "0",
+       "unit": "",
+       "label": "留白空图位",
+       "note": "比例差 >2 倍的超长图自动 contain 保完整"
+      }
+     ]
+    },
+    {
+     "type": "num_list",
+     "weight": 1,
+     "head": "尺寸适配 · 三条口径",
+     "items": [
+      {
+       "text": "smart：比例接近就 cover 铺满，超宽 / 超长保完整"
+      },
+      {
+       "text": "cover：原生 crop 填满，不拉伸"
+      },
+      {
+       "text": "contain：校徽与标识等比居中，不裁剪"
+      }
+     ],
+     "h": 1.36
+    }
+   ],
+   "conclusion": "图片全量落位 + 比例自适应，图文并茂且不牺牲可读性",
+   "conclusion_label": "图片规范",
+   "conclusion_tone": "red"
+  },
+  {
+   "type": "end",
+   "title": "感谢聆听，敬请批评指正",
+   "subtitle": "四问共享一条证据链 · 数值可复核 · 边界已逐条声明",
+   "points": [
+    "11 组 CSV 为唯一数据源",
+    "全部数值经管线锁定",
+    "情景参数不作法规限值",
+    "校徽与署名为占位"
+   ]
+  }
+ ],
+ "author": "GodLeaveMe"
+}

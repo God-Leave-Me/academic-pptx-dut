@@ -1,0 +1,532 @@
+[
+ {
+  "id": "p01_x0006",
+  "file": "figs_all/p01_x0006.jpg",
+  "page": 1,
+  "w": 1456,
+  "h": 816,
+  "ratio": 1.784,
+  "colors": 1009,
+  "bytes": 78474
+ },
+ {
+  "id": "p01_x0009",
+  "file": "figs_all/p01_x0009.jpg",
+  "page": 1,
+  "w": 1369,
+  "h": 911,
+  "ratio": 1.503,
+  "colors": 106,
+  "bytes": 25798
+ },
+ {
+  "id": "p01_x0011",
+  "file": "figs_all/p01_x0011.jpg",
+  "page": 1,
+  "w": 1536,
+  "h": 512,
+  "ratio": 3.0,
+  "colors": 31,
+  "bytes": 14248
+ },
+ {
+  "id": "p01_x0013",
+  "file": "figs_all/p01_x0013.jpg",
+  "page": 1,
+  "w": 400,
+  "h": 401,
+  "ratio": 0.998,
+  "colors": 143,
+  "bytes": 5094
+ },
+ {
+  "id": "p01_x0105",
+  "file": "figs_all/p01_x0105.jpg",
+  "page": 1,
+  "w": 719,
+  "h": 675,
+  "ratio": 1.065,
+  "colors": 349,
+  "bytes": 18372
+ },
+ {
+  "id": "p02_x0111",
+  "file": "figs_all/p02_x0111.jpg",
+  "page": 2,
+  "w": 626,
+  "h": 353,
+  "ratio": 1.773,
+  "colors": 6,
+  "bytes": 4816
+ },
+ {
+  "id": "p02_x0113",
+  "file": "figs_all/p02_x0113.jpg",
+  "page": 2,
+  "w": 1536,
+  "h": 864,
+  "ratio": 1.778,
+  "colors": 153,
+  "bytes": 22940
+ },
+ {
+  "id": "p03_x0250",
+  "file": "figs_all/p03_x0250.jpg",
+  "page": 3,
+  "w": 519,
+  "h": 719,
+  "ratio": 0.722,
+  "colors": 34,
+  "bytes": 8100
+ },
+ {
+  "id": "p04_x1303",
+  "file": "figs_all/p04_x1303.jpg",
+  "page": 4,
+  "w": 292,
+  "h": 162,
+  "ratio": 1.802,
+  "colors": 839,
+  "bytes": 10247
+ },
+ {
+  "id": "p04_x1304",
+  "file": "figs_all/p04_x1304.jpg",
+  "page": 4,
+  "w": 251,
+  "h": 141,
+  "ratio": 1.78,
+  "colors": 551,
+  "bytes": 5472
+ },
+ {
+  "id": "p04_x1306",
+  "file": "figs_all/p04_x1306.jpg",
+  "page": 4,
+  "w": 266,
+  "h": 167,
+  "ratio": 1.593,
+  "colors": 302,
+  "bytes": 5140
+ },
+ {
+  "id": "p04_x1402",
+  "file": "figs_all/p04_x1402.jpg",
+  "page": 4,
+  "w": 185,
+  "h": 266,
+  "ratio": 0.695,
+  "colors": 410,
+  "bytes": 9031
+ },
+ {
+  "id": "p04_x1405",
+  "file": "figs_all/p04_x1405.jpg",
+  "page": 4,
+  "w": 219,
+  "h": 316,
+  "ratio": 0.693,
+  "colors": 465,
+  "bytes": 9620
+ },
+ {
+  "id": "p04_x1406",
+  "file": "figs_all/p04_x1406.jpg",
+  "page": 4,
+  "w": 162,
+  "h": 233,
+  "ratio": 0.695,
+  "colors": 61,
+  "bytes": 8511
+ },
+ {
+  "id": "p04_x1407",
+  "file": "figs_all/p04_x1407.jpg",
+  "page": 4,
+  "w": 167,
+  "h": 241,
+  "ratio": 0.693,
+  "colors": 313,
+  "bytes": 7610
+ },
+ {
+  "id": "p04_x1408",
+  "file": "figs_all/p04_x1408.jpg",
+  "page": 4,
+  "w": 357,
+  "h": 203,
+  "ratio": 1.759,
+  "colors": 735,
+  "bytes": 10289
+ },
+ {
+  "id": "p04_x1410",
+  "file": "figs_all/p04_x1410.jpg",
+  "page": 4,
+  "w": 206,
+  "h": 297,
+  "ratio": 0.694,
+  "colors": 329,
+  "bytes": 11347
+ },
+ {
+  "id": "p04_x1411",
+  "file": "figs_all/p04_x1411.jpg",
+  "page": 4,
+  "w": 167,
+  "h": 241,
+  "ratio": 0.693,
+  "colors": 226,
+  "bytes": 6982
+ },
+ {
+  "id": "p04_x1412",
+  "file": "figs_all/p04_x1412.jpg",
+  "page": 4,
+  "w": 160,
+  "h": 230,
+  "ratio": 0.696,
+  "colors": 600,
+  "bytes": 6086
+ },
+ {
+  "id": "p04_x1413",
+  "file": "figs_all/p04_x1413.jpg",
+  "page": 4,
+  "w": 210,
+  "h": 210,
+  "ratio": 1.0,
+  "colors": 171,
+  "bytes": 4903
+ },
+ {
+  "id": "p04_x1414",
+  "file": "figs_all/p04_x1414.png",
+  "page": 4,
+  "w": 1270,
+  "h": 225,
+  "ratio": 5.644,
+  "colors": 13,
+  "bytes": 3997
+ },
+ {
+  "id": "p06_x1614",
+  "file": "figs_all/p06_x1614.jpg",
+  "page": 6,
+  "w": 271,
+  "h": 852,
+  "ratio": 0.318,
+  "colors": 405,
+  "bytes": 19169
+ },
+ {
+  "id": "p06_x1658",
+  "file": "figs_all/p06_x1658.jpg",
+  "page": 6,
+  "w": 234,
+  "h": 719,
+  "ratio": 0.325,
+  "colors": 377,
+  "bytes": 7920
+ },
+ {
+  "id": "p06_x1660",
+  "file": "figs_all/p06_x1660.jpg",
+  "page": 6,
+  "w": 303,
+  "h": 490,
+  "ratio": 0.618,
+  "colors": 398,
+  "bytes": 13784
+ },
+ {
+  "id": "p07_x3224",
+  "file": "figs_all/p07_x3224.jpg",
+  "page": 7,
+  "w": 306,
+  "h": 243,
+  "ratio": 1.259,
+  "colors": 209,
+  "bytes": 10101
+ },
+ {
+  "id": "p07_x3225",
+  "file": "figs_all/p07_x3225.jpg",
+  "page": 7,
+  "w": 478,
+  "h": 269,
+  "ratio": 1.777,
+  "colors": 741,
+  "bytes": 20061
+ },
+ {
+  "id": "p07_x3234",
+  "file": "figs_all/p07_x3234.jpg",
+  "page": 7,
+  "w": 298,
+  "h": 164,
+  "ratio": 1.817,
+  "colors": 554,
+  "bytes": 4724
+ },
+ {
+  "id": "p08_x3340",
+  "file": "figs_all/p08_x3340.jpg",
+  "page": 8,
+  "w": 137,
+  "h": 138,
+  "ratio": 0.993,
+  "colors": 351,
+  "bytes": 5268
+ },
+ {
+  "id": "p08_x3341",
+  "file": "figs_all/p08_x3341.jpg",
+  "page": 8,
+  "w": 197,
+  "h": 153,
+  "ratio": 1.288,
+  "colors": 480,
+  "bytes": 5243
+ },
+ {
+  "id": "p08_x3342",
+  "file": "figs_all/p08_x3342.jpg",
+  "page": 8,
+  "w": 196,
+  "h": 155,
+  "ratio": 1.265,
+  "colors": 460,
+  "bytes": 7450
+ },
+ {
+  "id": "p08_x3343",
+  "file": "figs_all/p08_x3343.jpg",
+  "page": 8,
+  "w": 266,
+  "h": 103,
+  "ratio": 2.583,
+  "colors": 191,
+  "bytes": 4260
+ },
+ {
+  "id": "p08_x3346",
+  "file": "figs_all/p08_x3346.png",
+  "page": 8,
+  "w": 1781,
+  "h": 210,
+  "ratio": 8.481,
+  "colors": 212,
+  "bytes": 19617
+ },
+ {
+  "id": "p09_x3509",
+  "file": "figs_all/p09_x3509.jpg",
+  "page": 9,
+  "w": 303,
+  "h": 305,
+  "ratio": 0.993,
+  "colors": 982,
+  "bytes": 15476
+ },
+ {
+  "id": "p09_x3522",
+  "file": "figs_all/p09_x3522.jpg",
+  "page": 9,
+  "w": 285,
+  "h": 195,
+  "ratio": 1.462,
+  "colors": 976,
+  "bytes": 9465
+ },
+ {
+  "id": "p09_x3523",
+  "file": "figs_all/p09_x3523.jpg",
+  "page": 9,
+  "w": 141,
+  "h": 205,
+  "ratio": 0.688,
+  "colors": 919,
+  "bytes": 4854
+ },
+ {
+  "id": "p09_x3524",
+  "file": "figs_all/p09_x3524.png",
+  "page": 9,
+  "w": 1277,
+  "h": 225,
+  "ratio": 5.676,
+  "colors": 23,
+  "bytes": 4069
+ },
+ {
+  "id": "p11_x3959",
+  "file": "figs_all/p11_x3959.jpg",
+  "page": 11,
+  "w": 209,
+  "h": 134,
+  "ratio": 1.56,
+  "colors": 978,
+  "bytes": 5942
+ },
+ {
+  "id": "p11_x4016",
+  "file": "figs_all/p11_x4016.jpg",
+  "page": 11,
+  "w": 210,
+  "h": 140,
+  "ratio": 1.5,
+  "colors": 947,
+  "bytes": 5009
+ },
+ {
+  "id": "p11_x4073",
+  "file": "figs_all/p11_x4073.jpg",
+  "page": 11,
+  "w": 210,
+  "h": 141,
+  "ratio": 1.489,
+  "colors": 992,
+  "bytes": 6275
+ },
+ {
+  "id": "p11_x4130",
+  "file": "figs_all/p11_x4130.jpg",
+  "page": 11,
+  "w": 275,
+  "h": 178,
+  "ratio": 1.545,
+  "colors": 1004,
+  "bytes": 8638
+ },
+ {
+  "id": "p11_x4187",
+  "file": "figs_all/p11_x4187.jpg",
+  "page": 11,
+  "w": 210,
+  "h": 137,
+  "ratio": 1.533,
+  "colors": 858,
+  "bytes": 5588
+ },
+ {
+  "id": "p11_x4244",
+  "file": "figs_all/p11_x4244.jpg",
+  "page": 11,
+  "w": 208,
+  "h": 133,
+  "ratio": 1.564,
+  "colors": 1014,
+  "bytes": 5408
+ },
+ {
+  "id": "p11_x4301",
+  "file": "figs_all/p11_x4301.jpg",
+  "page": 11,
+  "w": 210,
+  "h": 132,
+  "ratio": 1.591,
+  "colors": 993,
+  "bytes": 6714
+ },
+ {
+  "id": "p12_x4456",
+  "file": "figs_all/p12_x4456.jpg",
+  "page": 12,
+  "w": 188,
+  "h": 188,
+  "ratio": 1.0,
+  "colors": 997,
+  "bytes": 7322
+ },
+ {
+  "id": "p12_x4457",
+  "file": "figs_all/p12_x4457.jpg",
+  "page": 12,
+  "w": 190,
+  "h": 190,
+  "ratio": 1.0,
+  "colors": 1012,
+  "bytes": 8050
+ },
+ {
+  "id": "p12_x4458",
+  "file": "figs_all/p12_x4458.jpg",
+  "page": 12,
+  "w": 154,
+  "h": 154,
+  "ratio": 1.0,
+  "colors": 328,
+  "bytes": 4338
+ },
+ {
+  "id": "p12_x4460",
+  "file": "figs_all/p12_x4460.jpg",
+  "page": 12,
+  "w": 154,
+  "h": 154,
+  "ratio": 1.0,
+  "colors": 883,
+  "bytes": 5177
+ },
+ {
+  "id": "p12_x4462",
+  "file": "figs_all/p12_x4462.jpg",
+  "page": 12,
+  "w": 154,
+  "h": 154,
+  "ratio": 1.0,
+  "colors": 958,
+  "bytes": 4764
+ },
+ {
+  "id": "p12_x4463",
+  "file": "figs_all/p12_x4463.jpg",
+  "page": 12,
+  "w": 263,
+  "h": 207,
+  "ratio": 1.271,
+  "colors": 876,
+  "bytes": 10010
+ },
+ {
+  "id": "p12_x4464",
+  "file": "figs_all/p12_x4464.jpg",
+  "page": 12,
+  "w": 188,
+  "h": 188,
+  "ratio": 1.0,
+  "colors": 953,
+  "bytes": 5967
+ },
+ {
+  "id": "p12_x4465",
+  "file": "figs_all/p12_x4465.jpg",
+  "page": 12,
+  "w": 188,
+  "h": 188,
+  "ratio": 1.0,
+  "colors": 933,
+  "bytes": 6520
+ },
+ {
+  "id": "p13_x4470",
+  "file": "figs_all/p13_x4470.jpg",
+  "page": 13,
+  "w": 1024,
+  "h": 586,
+  "ratio": 1.747,
+  "colors": 992,
+  "bytes": 90310
+ },
+ {
+  "id": "p13_x4477",
+  "file": "figs_all/p13_x4477.png",
+  "page": 13,
+  "w": 1188,
+  "h": 771,
+  "ratio": 1.541,
+  "colors": 153,
+  "bytes": 15895
+ }
+]

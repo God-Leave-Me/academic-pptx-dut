@@ -1,0 +1,152 @@
+[
+ {
+  "id": "p04_data",
+  "file": "@/premium/data.png",
+  "source_type": "pptx-demo",
+  "page": 4,
+  "bbox": [
+   0.4,
+   1.4,
+   6.0,
+   4.0
+  ],
+  "w": 1230,
+  "h": 660,
+  "ratio": 1.864,
+  "sha1": "3742502fb5f8f49be265c26b3d40aa5198acb846",
+  "bytes": 60349,
+  "near_text": [
+   {
+    "text": "三类 CSV 的记录规模",
+    "distance": 0.0
+   }
+  ],
+  "heading": "11 组实测数据构成唯一事实来源",
+  "content_hint": "11 组实测数据构成唯一事实来源 ｜ 三类 CSV 的记录规模"
+ },
+ {
+  "id": "p05_fpeak",
+  "file": "@/premium/fpeak.png",
+  "source_type": "pptx-demo",
+  "page": 5,
+  "bbox": [
+   0.4,
+   1.4,
+   6.0,
+   4.0
+  ],
+  "w": 1410,
+  "h": 570,
+  "ratio": 2.474,
+  "sha1": "dff4acfe7f9277248c56d6a07a1be55ca09c147f",
+  "bytes": 53650,
+  "near_text": [
+   {
+    "text": "声学结构测度与检验",
+    "distance": 0.0
+   }
+  ],
+  "heading": "四问不是四道习题，而是同一条链路",
+  "content_hint": "四问不是四道习题，而是同一条链路 ｜ 声学结构测度与检验"
+ },
+ {
+  "id": "p08_fidelity",
+  "file": "@/premium/fidelity.png",
+  "source_type": "pptx-demo",
+  "page": 8,
+  "bbox": [
+   0.4,
+   1.4,
+   6.0,
+   4.0
+  ],
+  "w": 1700,
+  "h": 612,
+  "ratio": 2.778,
+  "sha1": "7be0317f69dce3fea569c35488ba35f83fa3f1d4",
+  "bytes": 80714,
+  "near_text": [
+   {
+    "text": "合成声学保真度衰减",
+    "distance": 0.0
+   }
+  ],
+  "heading": "远端残留相关度排除纯指数衰减形态",
+  "content_hint": "远端残留相关度排除纯指数衰减形态 ｜ 合成声学保真度衰减"
+ },
+ {
+  "id": "p11_response",
+  "file": "@/premium/response.png",
+  "source_type": "pptx-demo",
+  "page": 11,
+  "bbox": [
+   0.4,
+   1.4,
+   6.0,
+   4.0
+  ],
+  "w": 1410,
+  "h": 570,
+  "ratio": 2.474,
+  "sha1": "e490174fafa4ca042b690a9db87201537497808f",
+  "bytes": 52307,
+  "near_text": [
+   {
+    "text": "139 组配对播放实验响应率",
+    "distance": 0.0
+   }
+  ],
+  "heading": "三条结论各自有证据，也各自有边界",
+  "content_hint": "三条结论各自有证据，也各自有边界 ｜ 139 组配对播放实验响应率"
+ },
+ {
+  "id": "p11_efficacy",
+  "file": "@/premium/efficacy.png",
+  "source_type": "pptx-demo",
+  "page": 11,
+  "bbox": [
+   0.4,
+   1.4,
+   6.0,
+   4.0
+  ],
+  "w": 1410,
+  "h": 570,
+  "ratio": 2.474,
+  "sha1": "220bd3d67135d0500369a80fbf5c38d9cc921452",
+  "bytes": 78481,
+  "near_text": [
+   {
+    "text": "三类叫声的效能指数",
+    "distance": 0.0
+   }
+  ],
+  "heading": "三条结论各自有证据，也各自有边界",
+  "content_hint": "三条结论各自有证据，也各自有边界 ｜ 三类叫声的效能指数"
+ },
+ {
+  "id": "p07_cv",
+  "file": "@/premium/cv.png",
+  "source_type": "pptx-demo",
+  "page": 7,
+  "bbox": [
+   0.4,
+   1.4,
+   6.0,
+   4.0
+  ],
+  "w": 1410,
+  "h": 570,
+  "ratio": 2.474,
+  "sha1": "8501e9162d22747ba91b224c434a6538903010cc",
+  "bytes": 64837,
+  "near_text": [
+   {
+    "text": "按观测日期分组交叉验证",
+    "distance": 0.0
+   }
+  ],
+  "heading": "撇开定义性标志，连续测度难以可靠分类",
+  "content_hint": "撇开定义性标志，连续测度难以可靠分类 ｜ 按观测日期分组交叉验证"
+ }
+]
